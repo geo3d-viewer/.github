@@ -21,5 +21,4 @@ It is envisaged that future versions of the Geo3D Loader will support a wider ra
 
 Both Geo3D Loader and Geo3D Viewer are under active development by BGS and PGI. Features, workflows, and configuration options may evolve as the platform matures, and users should refer to the latest documentation and release notes for the most up-to-date guidance.
 
-- **Geo3D Programme:** [https://geo3d.pgi.gov.pl/en/program-geo3d](https://geo3d.pgi.gov.pl/en/program-geo3d)  
 - **Geo3D Viewer:**  [https://geo3d.pgi.gov.pl/en](https://geo3d.pgi.gov.pl/en)
